@@ -1,0 +1,69 @@
+{
+  "region_code": [
+    "C1",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C18",
+    "C19",
+    "C2",
+    "C20",
+    "C21",
+    "C22",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+  ],
+  "segment": [
+    "A",
+    "B1",
+    "B2",
+    "C1",
+    "C2",
+    "Utility"
+  ],
+  "model": [
+    "M1",
+    "M10",
+    "M11",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "M7",
+    "M8",
+    "M9"
+  ],
+  "fuel_type": [
+    "CNG",
+    "Diesel",
+    "Petrol"
+  ],
+  "ncap_rating": [
+    0,
+    2,
+    3,
+    4,
+    5
+  ],
+  "features": [
+    "subscription_length",
+    "vehicle_age",
+    "customer_age",
+    "region_code",
+    "segment",
+    "model",
+    "fuel_type",
+    "ncap_rating"
+  ]
+}

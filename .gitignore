@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+claims.db
+*.db
+Insurance claims data.csv
+previous-version/
+InsuranceDetection.ipynb
