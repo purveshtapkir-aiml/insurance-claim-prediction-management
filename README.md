@@ -32,3 +32,15 @@ The held-out evaluation from the supplied data gave ROC-AUC 0.641 and average pr
 ## Internet hosting
 
 The app currently runs locally. To share it on the public internet, deploy it to a hosting service and configure a persistent database, HTTPS, a unique secret key, and new admin credentials. Do not expose the local demo admin account or development server publicly.
+
+## 📸 Project Screenshots
+
+### 1. Homepage
+![Homepage](screenshots/homepage-1.png)
+![Homepage](screenshots/homepage-2.png)
+
+### 2. Customer Dashboard
+![Customer Dashboard](screenshots/customer-dashboard.png)
+
+### 3. Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
